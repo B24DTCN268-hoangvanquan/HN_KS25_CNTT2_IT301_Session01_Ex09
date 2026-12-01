@@ -21,7 +21,6 @@ Với danh sách `times` trong đoạn chạy thử (`["20:15", " 09:05 ", "20:4
 | 20 | 3 |
 | 21 | 2 |
 
-*(Các giờ còn lại đều bằng `0`, và có `3` dòng lỗi bị bỏ qua.)*
 
 3. Các bước kiểm tra trong parse_hour
 
@@ -30,8 +29,6 @@ Mình kiểm tra theo thứ tự sau:
 2. Kiểm tra độ dài chuỗi có đúng bằng `5` và ký tự ở vị trí thứ `2` có phải là dấu `:` hay không.
 3. Kiểm tra 2 ký tự đầu (`s[:2]`) và 2 ký tự cuối (`s[3:]`) có toàn là chữ số (`.isdigit()`) không.
 4. Ép kiểu sang `int` cho giờ và phút, rồi kiểm tra `0 <= gio <= 23` và `0 <= phut <= 59`. Nếu ổn thì trả về `gio`, sai chỗ nào thì trả về `None`.
-
-Lý do phải kiểm tra độ dài và dấu `:` trước khi gọi `int()` là để tránh lỗi `ValueError` hoặc lọt mấy chuỗi lạ (như chuỗi rỗng, chữ cái, ký tự đặc biệt hay dấu `+`/`-`) khi ép kiểu trực tiếp.
 
 4. Mã giả của peak_hour_message
 
