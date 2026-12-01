@@ -24,7 +24,7 @@ Với danh sách `times` trong đoạn chạy thử (`["20:15", " 09:05 ", "20:4
 
 3. Các bước kiểm tra trong parse_hour
 
-Mình kiểm tra theo thứ tự sau:
+ Kiểm tra theo thứ tự sau:
 1. Gọi `.strip()` để bỏ khoảng trắng thừa ở hai đầu chuỗi.
 2. Kiểm tra độ dài chuỗi có đúng bằng `5` và ký tự ở vị trí thứ `2` có phải là dấu `:` hay không.
 3. Kiểm tra 2 ký tự đầu (`s[:2]`) và 2 ký tự cuối (`s[3:]`) có toàn là chữ số (`.isdigit()`) không.
